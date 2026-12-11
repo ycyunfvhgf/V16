@@ -58,7 +58,7 @@ static const int INF_SCORE  = 31000;
 #ifndef CHK_SEE_MARGIN
 #define CHK_SEE_MARGIN -60
 #endif
-static const int MAX_PLY    = 128;   // search ply cap (stack / killers)
+static const int MAX_PLY    = 2048;  // search ply cap (stack / killers)
 static const int EVAL_CLAMP = 20000; // eval never enters mate-score territory
 static const int MAX_THREADS = 32;
 

@@ -247,6 +247,10 @@ engines); use `Threads=1` if you need reproducible games.
 
 ## 6. Changelog (useless)
 
+* **2026-12-10** — search ply cap raised from 128 to **2048** (`MAX_PLY`).
+  `go depth N` / `go mate N` are no longer clamped at 128; everything else
+  (mate scores, eval clamp, time management, node counts at shallow depth)
+  is unchanged. All three binaries rebuilt.
 * **2026-11-13** — `Threads` now defaults to **1** instead of the detected core
   count, matching every other CCRL engine. The engine can only see the machine,
   not the cores it was allocated, so an auto-default could oversubscribe a
