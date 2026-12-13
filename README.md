@@ -1,6 +1,6 @@
-# V16 V2.7 — single-file UCI engine.
+# Piston16, also know as: V16 is a single file UCI chess engine.
 
-V16 Chess Engine
+Piston16 Chess Engine
 Copyright © 2026 V16 Project
 
 All rights reserved.
@@ -13,11 +13,10 @@ prior written permission from the copyright holder.
 
 
 # Etched, Sketched, Designed, Engineered by Felix Wang. 
-Thank you for using V16.
+Thank you for using Piston16.
 
 
-Everything needed to run is in this folder. The NNUE weights are **linked into
-the executable**, so there is no `.nnue` file to ship, copy or configure.
+EVERYTHING YOU NEED IS IN THIS REPO. For the nnue, it come linked in with the EXE unless you download the unlinked version from src (which i dont know why you would)
 
 ```
 v16v2.7-avx2-bmi2-pext.exe   28,070,266 B   AVX2 + BMI2 (PEXT), x86-64-v3  <- default
@@ -28,32 +27,26 @@ books/README.txt                           drop CCRL's opening book here
 src/                                       full C++ source + build script (not needed to run)
 ```
 
-* UCI id: `V16V2.7 Superhuman Pulsar` (author `v16`).
-* Platform: **Windows 10 or newer, x86-64**, in two ISA flavours:
-  `avx2 ...` needs **AVX2 + BMI2 (PEXT)** — Intel Haswell 2013 / AMD Excavator 2015 or newer;
-  `... avx512` needs **AVX-512F/BW/DQ/VL** — Intel Skylake-SP/X 2017 or newer, AMD Zen 4 or newer.
-  No AVX-512 in the AVX2 build, no AVX2-only fallback for pre-2013 CPUs.
-* Runtime dependencies: **none to ship**. The only imports are `KERNEL32.dll`,
-  `ntdll.dll` and the OS-provided UCRT (`api-ms-win-crt-*`), all present on Windows 10+.
-  No Visual C++ redistributable, no installer, no registry writes, no temp files.
-* No external data: the 25,168,960-byte net is in `.rdata`; 3-piece endgames
-  (KQK / KRK / KPK) are generated in-process on demand and reported as `tbhits`.
+* UCI id: `V16V2.7 Superhuman Pulsar` (author `v16`) **will change soon**.
+* Platform: Windows 10 or newer AND IT DOES NOT SUPPORT 32 BIT, THIS ENGINE IS x86-64 ONLY! in two ISA flavours:
+  avx2 is for haswell or AMD excavtor or newer
+  avx512 is for Intel Skylake-SP/X or AMD Zen 4 and newer.
 
 ---
 
 ## Piston16 2.8 Selenium
 
-**Piston16 2.8 Selenium** is the newer engine in this repository, derived from
-V16 2.7. It adds continuation history for quiet moves and int16 NNUE
-accumulators. Binaries, full source and the head-to-head match PGNs are in
+**Piston16 2.8 Selenium** is the newer engine in this repo. 
+We have renamed it because V16 is just too generic
+full source and the PGNs are in
 `piston16-2.8/`.
 
-Across 830 games at 100/1000/5000 ms per move it scored **54.7%** against
+played 830 games at 100/1000/5000 ms per move it scored **54.7%** against
 V16 2.7 (**+33 Elo**, 95% CI +9 to +57). See
 [`piston16-2.8/README.md`](piston16-2.8/README.md).
 
 ---
-## 1. Quick start
+## 1. To start it quickly:
 
 ```bat
 v16v2.7-avx2-bmi2-pext.exe
@@ -61,11 +54,9 @@ v16v2.7-avx2-bmi2-pext.exe
 v16v2.7-avx512.exe
 ```
 
-UCI only — the engine speaks UCI on stdin/stdout and expects a GUI or tournament
-manager to drive it. `info string ...` diagnostics go to **stderr**, so they never
-pollute the UCI stream.
+UCI only.
 
-### Which binary to run
+### Which binary to run???
 
 | file | requires | CPUs |
 |---|---|---|
