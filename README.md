@@ -41,6 +41,18 @@ src/                                       full C++ source + build script (not n
 
 ---
 
+## Piston16 2.8 Selenium
+
+**Piston16 2.8 Selenium** is the newer engine in this repository, derived from
+V16 2.7. It adds continuation history for quiet moves and int16 NNUE
+accumulators. Binaries, full source and the head-to-head match PGNs are in
+`piston16-2.8/`.
+
+Across 830 games at 100/1000/5000 ms per move it scored **54.7%** against
+V16 2.7 (**+33 Elo**, 95% CI +9 to +57). See
+[`piston16-2.8/README.md`](piston16-2.8/README.md).
+
+---
 ## 1. Quick start
 
 ```bat

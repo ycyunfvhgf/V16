@@ -1,0 +1,14 @@
+The Forge of the Anvil
+V16 2.7 vs Piston16 2.8 Selenium
+Finished 2026-12-12T21:43:45.864532
+Rules: FIDE automatic + claimable (3-fold, 50-move, insufficient material)
+Time control: fixed movetime per move, both engines Threads=1 Hash=64
+
+[  100ms]  500 games  +159 =232 -109  score  55.0%  Elo(2.8-2.7) +35 [+4,+66]   14.8 min
+[ 1000ms]  230 games  +46 =162 -22  score  55.2%  Elo(2.8-2.7) +36 [-8,+82]   75.8 min
+[ 5000ms]  100 games  +12 =80 -8  score  52.0%  Elo(2.8-2.7) +14 [-55,+84]  144.9 min
+
+PGN files:
+  forge_100ms.pgn
+  forge_1000ms.pgn
+  forge_5000ms.pgn
